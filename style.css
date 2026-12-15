@@ -660,3 +660,39 @@ body.about-page {
   max-width: 100%;
   height: auto;
 }
+
+
+.post-page .post-opening mark {
+  padding: .05em .25em;
+  color: var(--berry);
+  background: var(--lemon);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.post-page .post-next {
+  display: block;
+  padding: 1rem 1.35rem;
+  border: 2px solid var(--ink);
+  box-shadow: 5px 5px var(--ink);
+  background: var(--pink);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.post-page .post-next-label {
+  display: block;
+  font: bold .85rem/1.5 "Courier New", monospace;
+}
+
+.post-page .post-next-title {
+  display: block;
+  margin-top: .2rem;
+  color: var(--berry);
+  font: 1.4rem/1.25 Georgia, serif;
+  overflow-wrap: anywhere;
+}
+
+.post-page .post-next:hover .post-next-title {
+  text-decoration: underline;
+}
