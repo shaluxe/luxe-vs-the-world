@@ -480,3 +480,103 @@ body.about-page {
     width: auto;
   }
 }
+
+/* Blog — Poolside journal */
+
+.blog-page .blog-layout {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+}
+
+.blog-page .blog-intro {
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.blog-page .blog-intro h1 {
+  margin-bottom: .65rem;
+}
+
+.blog-page .journal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.9rem, 2vw, 1.5rem);
+  list-style: none;
+  padding: 0;
+}
+
+.blog-page .journal-featured {
+  grid-column: 1 / -1;
+}
+
+.blog-page .journal-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: .9rem;
+  height: 100%;
+  min-height: 9.5rem;
+  padding: clamp(1rem, 2.5vw, 1.6rem);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.blog-page .journal-grid li:nth-child(3n + 2) .journal-card {
+  background: var(--lemon);
+}
+
+.blog-page .journal-grid li:nth-child(3n) .journal-card {
+  background: var(--pink);
+}
+
+.blog-page .journal-featured .journal-card {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .75rem 1.5rem;
+  min-height: auto;
+  background: var(--berry);
+  color: white;
+}
+
+.blog-page .journal-title {
+  font: normal clamp(1.35rem, 2.5vw, 1.85rem)/1.15 Georgia, serif;
+  overflow-wrap: anywhere;
+}
+
+.blog-page .journal-featured .journal-title {
+  font-size: clamp(1.9rem, 4vw, 3.4rem);
+  font-style: italic;
+}
+
+.blog-page .journal-read {
+  font: bold .85rem/1.4 "Courier New", monospace;
+}
+
+.blog-page .journal-card:hover .journal-title {
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+
+.blog-page .journal-card:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 5px;
+}
+
+@media (max-width: 850px) {
+  .blog-page .journal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .blog-page .journal-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .blog-page .journal-card {
+    min-height: auto;
+  }
+}
