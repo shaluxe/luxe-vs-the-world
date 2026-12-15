@@ -1,87 +1,289 @@
-/* ========== BASIC RESET + BODY ========== */
+/* About Me — Poolside scrapbook */
+body.about-page {
+  --ink: #182d56;
+  --pink: #fad2e3;
+  --berry: #9b1e55;
+  --lemon: #fff090;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 0;
+  color: var(--ink);
+  background: #75d8dc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath fill='%23182D56' fill-opacity='.27' d='M12 16s-5-3.4-5-6.1a2.7 2.7 0 0 1 5-1.4 2.7 2.7 0 0 1 5 1.4C17 12.6 12 16 12 16Z'/%3E%3C/svg%3E");
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.about-page .about-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  padding: 1rem 4vw;
+  background: var(--pink);
+  border-bottom: 2px solid var(--ink);
+}
+
+.about-page .glitch-header {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(.75rem, 2vw, 1.2rem);
+  line-height: 1.6;
+}
+
+.about-page .glitch-header::before,
+.about-page .glitch-header::after {
+  content: none;
+}
+
+.about-page nav {
+  gap: .35rem;
+  justify-content: flex-start;
+  margin: 0;
+}
+
+.about-page nav a {
+  padding: .25rem .65rem;
+  border: 0;
+  border-radius: 0;
+  color: var(--ink);
+  background: transparent;
+  font: 650 .95rem/1.5 system-ui, sans-serif;
+}
+
+.about-page nav a:hover,
+.about-page nav a[aria-current="page"] {
+  color: var(--ink);
+  background: var(--lemon);
+}
+
+.about-page main.about-layout {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-content: center;
+  align-items: start;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  width: min(92%, 1350px);
+  max-width: none;
+  padding: clamp(1.75rem, 5vw, 4rem) 0;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.about-page .about-letter,
+.about-page .about-photo,
+.about-page .about-note,
+.about-page .about-music {
+  border: 2px solid var(--ink);
+  box-shadow: 5px 5px var(--ink);
+}
+
+.about-page .about-letter {
+  align-self: center;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  background: #fff9f5;
+}
+
+.about-page .about-letter h1 {
+  margin: 0 0 1.25rem;
+  color: var(--berry);
+  font: italic clamp(2.7rem, 6vw, 5.5rem)/.98 Georgia, serif;
+  letter-spacing: -.06em;
+  text-shadow: none;
+}
+
+.about-page .about-letter p {
+  max-width: 45ch;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+}
+
+.about-page .about-sidebar {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.about-page .about-photo {
+  justify-self: center;
+  width: min(100%, 245px);
+  padding: .65rem;
+  background: #fff;
+  transform: rotate(-4deg);
+}
+
+.about-page .about-photo-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about-page .about-photo figcaption {
+  padding-top: .45rem;
+  text-align: center;
+  font: italic 1rem Georgia, serif;
+}
+
+.about-page .about-note,
+.about-page .about-music {
+  padding: .9rem 1.1rem;
+}
+
+.about-page .about-note {
+  background: var(--lemon);
+}
+
+.about-page .about-music {
+  background: var(--pink);
+  border-radius: 12px;
+}
+
+.about-page .about-sidebar h2 {
+  margin: 0 0 .45rem;
+  color: var(--ink);
+  font: bold 1rem/1.35 "Courier New", monospace;
+  text-shadow: none;
+}
+
+.about-page .about-sidebar p {
+  font-size: 1rem;
+}
+
+.about-page .music-screen {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  padding: .75rem;
+  border: 2px solid var(--ink);
+  border-radius: 5px;
+  background: var(--berry);
+  color: #fff;
+}
+
+.about-page .record {
+  display: grid;
+  flex: 0 0 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, #182d56 0 3px, #334670 4px 5px);
+}
+
+.about-page .record span {
+  padding: 0 .35rem;
+  border-radius: 50%;
+  background: var(--lemon);
+  color: var(--ink);
+}
+
+.about-page .music-screen .track-title {
+  font: bold 1.25rem Georgia, serif;
+}
+
+.about-page .music-screen .track-artist {
+  font-size: .875rem;
+}
+
+.about-page .track-line {
+  height: 5px;
+  margin-top: .75rem;
+  border-radius: 5px;
+  background: linear-gradient(to right, var(--berry) 38%, #fff9f5 38
+
+Replace **everything in `style.css`** with this. It keeps the existing styles for your other pages and gives **About Me** the Poolside redesign: turquoise hearts, a wide layout, your tilted portrait, a yellow hobbies card, and the pink music player. I also fixed the invalid color values and removed the HTML `<style>` tags from the stylesheet.
+
+```css
+@import url("https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap");
+
+/* Shared styles */
+
 * {
+  box-sizing: border-box;
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
-  cursor: url('assets/cross-cursor.png'), auto;
+  cursor: url("assets/cross-cursor.png"), auto;
 }
 
 body {
-  font-family: 'VT323', monospace;
-  background: linear-gradient(to bottom, #fcefee, #ffe8f4);
-  color: #6A0DAD;
   padding: 2rem;
-  line-height: 1.7;
+  background: linear-gradient(to bottom, #fcefee, #ffe8f4);
+  color: #6a0dad;
+  font: 1rem/1.7 "VT323", monospace;
 }
 
-/* ========== TYPOGRAPHY ========== */
-h1, h2, .section-title {
-  font-family: 'Press Start 2P', cursive;
-  font-size: 1.4rem;
-  color: #6A0DAD;
+h1,
+h2,
+.section-title {
   margin-bottom: 1rem;
-  text-shadow: 1px 1px 0 #A8D5BA;
+  color: #6a0dad;
+  font: 1.4rem/1.5 "Press Start 2P", monospace;
+  text-shadow: 1px 1px 0 #a8d5ba;
 }
 
-p, li {
+p,
+li {
   font-size: 1.2rem;
 }
 
-/* ========== HEADER / GLITCH ========== */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* Header and navigation */
+
 .glitch-header {
-  font-family: 'Press Start 2P', cursive;
-  font-size: 2.5rem;
-  color: #63088a;
   position: relative;
-  text-align: center;
   margin-bottom: 2rem;
+  color: #63088a;
+  font: clamp(1rem, 5vw, 2.5rem)/1.6 "Press Start 2P", monospace;
+  text-align: center;
 }
 
 .glitch-header::before,
 .glitch-header::after {
-  content: attr(data-text);
   position: absolute;
   top: 0;
   width: 100%;
   overflow: hidden;
+  color: #d591f2;
+  content: attr(data-text);
+  pointer-events: none;
+  animation: glitch .8s infinite linear alternate-reverse;
 }
 
 .glitch-header::before {
   left: 2px;
-  color: ##d591f2;
-  animation: glitch 0.8s infinite linear alternate-reverse;
 }
 
 .glitch-header::after {
   left: -2px;
-  color: ##d591f2;
-  animation: glitch 0.8s infinite linear alternate-reverse;
 }
 
 @keyframes glitch {
-  0% { clip: rect(0, 900px, 0, 0); }
-  50% { clip: rect(0, 900px, 9999px, 0); }
-  100% { clip: rect(0, 900px, 0, 0); }
+  0%, 100% { clip-path: inset(0 0 100%); }
+  50% { clip-path: inset(0); }
 }
 
-/* ========== NAVIGATION ========== */
 nav {
   display: flex;
-  gap: 1rem;
-  justify-content: center;
-  margin-bottom: 2rem;
   flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
 }
 
 nav a {
-  font-family: 'VT323', monospace;
-  color: #6d3c52;
-  background: #fff0f8;
-  padding: 0.6rem 1rem;
+  padding: .6rem 1rem;
   border: 1px solid #f7cad0;
   border-radius: 6px;
+  background: #fff0f8;
+  color: #6d3c52;
+  font-family: "VT323", monospace;
   text-decoration: none;
-  transition: all 0.3s;
+  transition: background-color .3s, color .3s;
 }
 
 nav a:hover {
@@ -89,20 +291,20 @@ nav a:hover {
   color: #000;
 }
 
-/* ========== MAIN CONTENT ========== */
+/* Existing page content */
+
 main {
   max-width: 700px;
   margin: 0 auto;
-  background: #fff8fc;
   padding: 2rem;
   border-radius: 10px;
+  background: #fff8fc;
   box-shadow: 4px 4px 0 #ffbbdd;
 }
 
-/* ========== BLOG LIST ========== */
 .blog-list {
-  list-style: square;
   padding-left: 1.5rem;
+  list-style: square;
 }
 
 .blog-list li {
@@ -110,64 +312,64 @@ main {
 }
 
 .blog-list a {
+  color: #6a0dad;
   text-decoration: none;
-  color: #6A0DAD;
 }
 
 .blog-list a:hover {
   text-decoration: underline;
-  color: #6A0DAD;
 }
 
-/* ========== ABOUT BOX ========== */
 .about-box {
-  background: #fff0f8;
-  border: 1px dashed #C8A2C8;
   padding: 1.5rem;
+  border: 1px dashed #c8a2c8;
   border-radius: 8px;
+  background: #fff0f8;
 }
 
-/* ========== VERSE BOX ========== */
 .verse-box {
-  background: #fff8f8;
-  border-left: 6px solid #C8A2C8;
   padding: 1.5rem;
+  border-left: 6px solid #c8a2c8;
+  background: #fff8f8;
   font-style: italic;
 }
 
 .verse {
-  font-size: 1.3rem;
   margin-bottom: 1rem;
+  font-size: 1.3rem;
 }
 
 .reference {
-  text-align: right;
+  color: #c8a2c8;
   font-size: 1rem;
-  color: #C8A2C8;
+  text-align: right;
 }
 
-/* ========== TYPEWRITER EFFECT ========== */
 .typewriter p {
+  width: 0;
+  max-width: 90%;
+  margin: 50px auto;
   overflow: hidden;
-  border-right: 3px solid #C8A2C8;
-  white-space: nowrap;
-  margin: 0 auto;
+  border-right: 2px solid #6a0dad;
+  color: #6a0dad;
+  font: 14px/1.7 "Press Start 2P", monospace;
   letter-spacing: 2px;
-  animation: typing 4s steps(40, end), blink 0.75s step-end infinite;
-  width: fit-content;
+  text-align: center;
+  text-shadow: 1px 1px #c8a2c8;
+  white-space: nowrap;
+  animation: typing 4s steps(50, end) forwards, blink .75s step-end infinite;
 }
 
 @keyframes typing {
-  from { width: 0 }
-  to { width: 100% }
+  from { width: 0; }
+  to { width: 100%; }
 }
 
 @keyframes blink {
-  from, to { border-color: transparent }
-  50% { border-color: #C8A2C8; }
+  0%, 100% { border-color: transparent; }
+  50% { border-color: #ff00ff; }
 }
 
-/* ========== MUSIC PLAYER ========== */
 .music-player {
   margin-top: 2rem;
   text-align: center;
@@ -177,98 +379,85 @@ main {
   width: 80%;
   max-width: 300px;
   border-radius: 6px;
-  background: #C8A2C8;
+  background: #c8a2c8;
   box-shadow: 0 0 8px #ffaad4;
 }
 
-/* ========== FOOTER ========== */
 footer {
-  text-align: center;
   margin-top: 3rem;
-  font-size: 0.9rem;
-  color: #6A0DAD;
+  color: #6a0dad;
+  font-size: .9rem;
+  text-align: center;
 }
 
 .chat-wall {
-  margin: 2rem auto;
   max-width: 600px;
-  background: #fff0f8;
+  margin: 2rem auto;
   padding: 1.5rem;
   border: 2px dashed #ffb6c1;
   border-radius: 10px;
+  background: #fff0f8;
   box-shadow: 2px 2px 5px #d88aa2;
 }
 
 .chat-wall input {
-  padding: 0.5rem;
-  font-family: inherit;
   width: 70%;
+  padding: .5rem;
+  font-family: inherit;
 }
 
 .chat-wall button {
-  padding: 0.5rem 1rem;
-  font-family: inherit;
+  padding: .5rem 1rem;
+  border: 0;
   background: #ffaad4;
-  border: none;
+  font-family: inherit;
   cursor: pointer;
 }
 
 .status-bar {
-  text-align: center;
   margin-top: 2rem;
-  font-size: 1.2rem;
-  font-family: 'VT323', monospace;
+  font: 1.2rem "VT323", monospace;
+  text-align: center;
 }
 
 .status-bar span {
   display: block;
-  margin: 0.5rem 0;
+  margin: .5rem 0;
 }
 
 .bff-popup {
   position: fixed;
-  bottom: 2rem;
   right: 2rem;
-  background-color: ##e8a8ff;
-  border: 2px dashed #ff69b4;
-  padding: 1rem 1.2rem;
-  font-family: 'VT323', monospace;
-  font-size: 1rem;
-  box-shadow: 2px 2px 5px #d88aa2;
-  border-radius: 10px;
+  bottom: 2rem;
   z-index: 1000;
-  animation: popIn 0.3s ease;
-  transition: opacity 0.3s;
+  padding: 1rem 1.2rem;
+  border: 2px dashed #ff69b4;
+  border-radius: 10px;
+  background: #e8a8ff;
+  box-shadow: 2px 2px 5px #d88aa2;
+  font: 1rem "VT323", monospace;
+  animation: pop-in .3s ease;
+  transition: opacity .3s;
 }
 
 .hidden {
   display: none;
 }
 
-@keyframes popIn {
-  from {
-    opacity: 0;
-    transform: translateY(20px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+@keyframes pop-in {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .heart {
   display: inline-block;
-  animation: bounce 0.8s infinite;
-  margin-right: 0.5rem;
+  margin-right: .5rem;
+  animation: bounce .8s infinite;
 }
 
 @keyframes bounce {
-  0%, 100% {
-    transform: translateY(0);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
 }
 
 .commentbox {
@@ -276,34 +465,237 @@ footer {
   margin: 2rem auto;
 }
 
-<style>
-  /* Pixel type font */
-  @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+/* About Me — Poolside scrapbook */
+
+body.about-page {
+  --ink: #182d56;
+  --pool: #75d8dc;
+  --pink: #fad2e3;
+  --berry: #9b1e55;
+  --lemon: #fff090;
+  --paper: #fff9f5;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 0;
+  background: var(--pool) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath fill='%23182D56' fill-opacity='.27' d='M12 16s-5-3.4-5-6.1a2.7 2.7 0 0 1 5-1.4 2.7 2.7 0 0 1 5 1.4C17 12.6 12 16 12 16Z'/%3E%3C/svg%3E");
+  color: var(--ink);
+  font: 1rem/1.6 system-ui, sans-serif;
+}
+
+.about-page p {
+  font-size: 1rem;
+}
+
+.about-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem 1.5rem;
+  padding: 1rem 4vw;
+  border-bottom: 2px solid var(--ink);
+  background: var(--pink);
+}
+
+.about-header .glitch-header {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(.75rem, 2vw, 1.25rem);
+  text-align: left;
+}
+
+.about-header .glitch-header::before,
+.about-header .glitch-header::after {
+  content: none;
+}
+
+.about-header nav {
+  justify-content: flex-start;
+  gap: .35rem;
+  margin: 0;
+}
+
+.about-header nav a {
+  padding: .3rem .65rem;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font: 650 .95rem/1.5 system-ui, sans-serif;
+}
+
+.about-header nav a:hover,
+.about-header nav a[aria-current="page"] {
+  background: var(--lemon);
+  color: var(--ink);
+}
+
+.about-page .about-layout {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  align-content: center;
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 3rem);
+  width: min(92%, 1350px);
+  max-width: none;
+  margin: 0 auto;
+  padding: clamp(1.75rem, 5vw, 4rem) 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.about-letter,
+.about-photo,
+.about-note,
+.about-music {
+  border: 2px solid var(--ink);
+  box-shadow: 5px 5px var(--ink);
+}
+
+.about-letter {
+  padding: clamp(1.5rem, 5vw, 4rem);
+  background: var(--paper);
+}
+
+.about-letter h1 {
+  margin-bottom: 1.25rem;
+  color: var(--berry);
+  font: italic clamp(2.7rem, 6vw, 5.5rem)/.98 Georgia, serif;
+  letter-spacing: -.06em;
+  text-shadow: none;
+}
+
+.about-page .about-letter p {
+  max-width: 45ch;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+}
+
+.about-sidebar {
+  display: grid;
+  gap: 1.2rem;
+}
+
+.about-photo {
+  justify-self: center;
+  width: min(100%, 245px);
+  padding: .65rem;
+  background: white;
+  transform: rotate(-4deg);
+}
+
+.about-photo-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.about-photo figcaption {
+  padding-top: .45rem;
+  font: italic 1rem/1.4 Georgia, serif;
+  text-align: center;
+}
+
+.about-note,
+.about-music {
+  padding: .9rem 1.1rem;
+}
+
+.about-note {
+  background: var(--lemon);
+}
+
+.about-music {
+  border-radius: 12px;
+  background: var(--pink);
+}
+
+.about-sidebar h2 {
+  margin-bottom: .45rem;
+  color: var(--ink);
+  font: bold 1rem/1.35 "Courier New", monospace;
+  text-shadow: none;
+}
+
+.about-music .music-screen {
+  display: flex;
+  align-items: center;
+  gap: .85rem;
+  padding: .75rem;
+  border: 2px solid var(--ink);
+  border-radius: 5px;
+  background: var(--berry);
+  color: white;
+}
+
+.about-music .record {
+  display: grid;
+  flex: 0 0 3rem;
+  height: 3rem;
+  place-items: center;
+  border-radius: 50%;
+  background: repeating-radial-gradient(circle, #182d56 0 3px, #334670 4px 5px);
+}
+
+.about-music .record span {
+  padding: 0 .35rem;
+  border-radius: 50%;
+  background: var(--lemon);
+  color: var(--ink);
+}
+
+.about-music .track-title {
+  font: bold 1.25rem/1.2 Georgia, serif;
+}
+
+.about-music .track-artist {
+  font-size: .875rem;
+}
+
+.about-music .track-line {
+  height: 5px;
+  margin-top: .75rem;
+  border-radius: 5px;
+  background: linear-gradient(to right, var(--berry) 38%, var(--paper) 38%);
+}
+
+.about-footer {
+  margin: 0;
+  padding: .85rem 1rem;
+  border-top: 2px solid var(--ink);
+  background: var(--lemon);
+  color: var(--ink);
+}
+
+.about-footer p {
+  font: bold .9rem/1.5 "Courier New", monospace;
+}
+
+@media (max-width: 680px) {
+  .about-page .about-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glitch-header::before,
+  .glitch-header::after {
+    content: none;
+  }
 
   .typewriter p {
-    font-family: 'Press Start 2P', cursive;
-    font-size: 14px;
-    color: #6A0DAD;
-    text-shadow: 1px 1px #C8A2C8;
-    white-space: nowrap;
-    overflow: hidden;
-    border-right: 2px solid #6A0DAD;
-    width: 0;
-    animation:
-      typing 4s steps(50, end) forwards,
-      blink 0.75s step-end infinite;
-    margin: 50px auto;
-    text-align: center;
-    max-width: 90%;
+    width: auto;
+    border-right: 0;
+    white-space: normal;
   }
 
-  @keyframes typing {
-    from { width: 0; }
-    to { width: 100%; }
+  .typewriter p,
+  .heart,
+  .bff-popup {
+    animation: none;
   }
-
-  @keyframes blink {
-    0%, 100% { border-color: transparent; }
-    50% { border-color: #ff00ff; }
-  }
-</style>
+}
