@@ -1,39 +1,111 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>About Me | Luxe vs the World</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Me | Luxe vs the World</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #182D56;
+    background: #75D8DC url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath fill='%23182D56' fill-opacity='.27' d='M12 16s-5-3.4-5-6.1a2.7 2.7 0 0 1 5-1.4 2.7 2.7 0 0 1 5 1.4C17 12.6 12 16 12 16Z'/%3E%3C/svg%3E");
+    font: 1rem/1.6 system-ui, sans-serif;
+  }
+  h1, h2, p, figure { margin: 0; }
+  a { color: inherit; }
+  .wrap { width: min(1200px, 92%); margin-inline: auto; }
+  header { background: #FAD2E3; border-bottom: 2px solid; }
+  .masthead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem 1rem; padding-block: 1rem; }
+  .brand { font: bold clamp(1.1rem, 3vw, 1.65rem) "Courier New", monospace; }
+  nav { display: flex; flex-wrap: wrap; gap: .35rem; }
+  nav a { padding: .25rem .55rem; font-weight: 650; text-decoration: none; }
+  nav a:hover, nav [aria-current] { background: #FFF090; }
+  main { flex: 1; display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: clamp(1.2rem, 4vw, 3rem); padding-block: clamp(1.6rem, 5vw, 4rem); }
+  .letter, .photo, .note, .music { border: 2px solid #182D56; box-shadow: 5px 5px #182D56; }
+  .letter { display: grid; align-content: center; gap: 1rem; padding: clamp(1.5rem, 5vw, 4rem); background: #FFF9F5; }
+  h1 { color: #9B1E55; font: italic clamp(2.75rem, 7vw, 5.5rem)/1 Georgia, serif; letter-spacing: -.06em; }
+  .letter p { max-width: 43ch; font-size: clamp(1rem, 1.8vw, 1.2rem); }
+  aside { display: grid; align-content: center; gap: 1rem; }
+  .photo { justify-self: center; width: min(100%, 215px); padding: .6rem; background: white; transform: rotate(-4deg); }
+  .photo img { display: block; width: 100%; height: auto; }
+  .photo img[hidden], .photo-picker[hidden] { display: none; }
+  .photo-picker { display: grid; place-items: center; gap: .45rem; padding: .8rem; min-height: 125px; background: #FAD2E3; text-align: center; font-weight: bold; }
+  .photo-picker input { width: 100%; font: inherit; font-size: .8rem; }
+  figcaption { padding-top: .4rem; text-align: center; font: italic 1rem Georgia, serif; }
+  .note, .music { padding: .85rem 1rem; }
+  .note { background: #FFF090; }
+  .music { background: #FAD2E3; border-radius: 12px; }
+  h2 { margin-bottom: .4rem; font: bold 1rem/1.35 "Courier New", monospace; }
+  .screen { display: flex; align-items: center; gap: .8rem; padding: .75rem; background: #9B1E55; color: white; border: 2px solid #182D56; border-radius: 5px; }
+  .record { display: grid; place-items: center; flex: 0 0 3rem; height: 3rem; border-radius: 50%; background: repeating-radial-gradient(circle, #182D56 0 3px, #334670 4px 5px); }
+  .record span { padding: 0 .35rem; border-radius: 50%; background: #FFF090; color: #182D56; }
+  .track { font: bold 1.25rem Georgia, serif; }
+  .line { height: 5px; margin-top: .7rem; border-radius: 5px; background: linear-gradient(to right, #9B1E55 38%, #FFF9F5 38%); }
+  footer { padding: .85rem; border-top: 2px solid; background: #FFF090; text-align: center; font: bold .9rem/1.5 "Courier New", monospace; }
+  @media (max-width: 650px) { main { grid-template-columns: 1fr; } }
+</style>
 </head>
 <body>
+<header>
+  <div class="wrap masthead">
+    <span class="brand">Luxe vs the World ♡</span>
+    <nav aria-label="Main navigation">
+      <span>Home</span>
+      <span>Blog</span>
+      <a href="#about" aria-current="page">About Me</a>
+      <a href="https://www.instagram.com/shaluxe/">Socials</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="about">
+  <section class="letter">
+    <h1>Hey, I’m Shaluxe.</h1>
+    <p>I usually have more to say after the conversation is over, and honestly, it’s usually worth hearing. Some days I’m overthinking a five-minute interaction. Other days I’m having the time of my life and looking good doing it. Either way, I’ll tell it better here.</p>
+  </section>
+  <aside aria-label="A little more about Shaluxe">
+    <figure class="photo">
+      <label class="photo-picker">
+        Choose your photo
+        <input type="file" accept="image/*" />
+      </label>
+      <img hidden alt="Shaluxe seated in front of a wall of ornate mirrors" />
+      <figcaption>Hi, it’s me ♡</figcaption>
+    </figure>
+    <section class="note">
+      <h2>Things I’ll lose track of time doing</h2>
+      <p>Playing video games, making art, sewing, and collecting vinyl.</p>
+    </section>
+    <section class="music">
+      <h2>Currently looping ♫</h2>
+      <div class="screen">
+        <div class="record" aria-hidden="true"><span>♡</span></div>
+        <div><p class="track">Damaged Goods</p><p>Larissa Lambert</p></div>
+      </div>
+      <div class="line" aria-hidden="true"></div>
+    </section>
+  </aside>
+</main>
+<footer>Luxe vs the World ♡ Hand-sewn for the internet.</footer>
+<script>
+  const picker = document.querySelector(".photo-picker");
+  const photo = document.querySelector(".photo img");
 
-  <div class="glitch-header" data-text="Luxe vs the World">Luxe vs the World</div>
-
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="blog.html">Blog</a>
-    <a href="about.html">About Me</a>
-    <a href="verse.html">Verse of the Day</a>
-    <a href="https://www.instagram.com/lvwblog/" target="_blank">Socials</a>
-  </nav>
-
-  <main>
-    <h2 class="section-title">about me:</h2>
-
-    <div class="about-box">
-      <p><strong>name:</strong> Shaluxe</p>
-      <p><strong>mission:</strong> Sharing the gospel one post at a time.</p>
-      <p><strong>likes:</strong> Worshipping God, Reading, Sewing, Crocheting, Collecting Vinyls.</p>
-      <p><strong>currently looping:</strong> "Surrounded By Holy - Bethel Music & Zahriya Zachary"</p>
-    </div>
-  </main>
-
-  <footer>
-    <p>&copy; 2025 Luxe vs the World. All Rights Reserved — but freely given by Grace ✨</p>
-  </footer>
-
-  <script src="script.js"></script>
+  picker.querySelector("input").addEventListener("change", event => {
+    const file = event.target.files[0];
+    if (!file) return;
+    const url = URL.createObjectURL(file);
+    photo.onload = () => {
+      photo.hidden = false;
+      picker.hidden = true;
+      URL.revokeObjectURL(url);
+    };
+    photo.onerror = () => URL.revokeObjectURL(url);
+    photo.src = url;
+  });
+</script>
 </body>
 </html>
