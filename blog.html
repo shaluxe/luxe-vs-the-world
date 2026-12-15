@@ -1,43 +1,130 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Blog | Luxe vs the World</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog | Luxe vs the World</title>
+<style>
+  * { box-sizing: border-box; }
+  :root {
+    --ink: #182d56;
+    --pink: #fad2e3;
+    --berry: #9b1e55;
+    --lemon: #fff090;
+    --paper: #fff9f5;
+  }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: var(--ink);
+    background: #75d8dc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath fill='%23182D56' fill-opacity='.27' d='M12 16s-5-3.4-5-6.1a2.7 2.7 0 0 1 5-1.4 2.7 2.7 0 0 1 5 1.4C17 12.6 12 16 12 16Z'/%3E%3C/svg%3E");
+    font: 1rem/1.6 system-ui, sans-serif;
+  }
+  h1, p, ul { margin: 0; }
+  .wrap { width: min(92%, 1350px); margin-inline: auto; }
+  header { background: var(--pink); border-bottom: 2px solid var(--ink); }
+  .masthead {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .65rem 1.5rem;
+    padding-block: 1rem;
+  }
+  .brand { font: bold clamp(1rem, 3vw, 1.65rem) "Courier New", monospace; }
+  nav { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
+  nav a, nav span { padding: .25rem .55rem; color: inherit; font-weight: 650; text-decoration: none; }
+  nav a:hover, nav [aria-current] { background: var(--lemon); }
+  main { flex: 1; padding-block: clamp(1.5rem, 4vw, 3rem); }
+  .intro, .card { border: 2px solid var(--ink); box-shadow: 4px 4px var(--ink); }
+  .intro { background: var(--paper); padding: clamp(1.4rem, 4vw, 3rem); }
+  h1 {
+    margin-bottom: .65rem;
+    color: var(--berry);
+    font: italic clamp(2.8rem, 7vw, 5.5rem)/.98 Georgia, serif;
+    letter-spacing: -.06em;
+  }
+  .entries {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(.9rem, 2vw, 1.5rem);
+    margin-top: clamp(1.2rem, 3vw, 2rem);
+    padding: 0;
+    list-style: none;
+  }
+  .entries li:first-child { grid-column: 1 / -1; }
+  .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: .85rem;
+    height: 100%;
+    min-height: 9rem;
+    padding: clamp(1rem, 2.5vw, 1.6rem);
+    background: var(--paper);
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .entries li:nth-child(3n + 2) .card { background: var(--lemon); }
+  .entries li:nth-child(3n) .card { background: var(--pink); }
+  .entries li:first-child .card {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    min-height: auto;
+    background: var(--berry);
+    color: white;
+  }
+  .title { font: normal clamp(1.3rem, 2.5vw, 1.85rem)/1.15 Georgia, serif; }
+  .entries li:first-child .title { font: italic clamp(1.9rem, 4vw, 3.4rem)/1.15 Georgia, serif; }
+  .read { font: bold .85rem "Courier New", monospace; }
+  .card:hover .title { text-decoration: underline; text-underline-offset: .15em; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+  footer {
+    padding: 1rem;
+    border-top: 2px solid var(--ink);
+    background: var(--pink);
+    text-align: center;
+    font: bold .9rem/1.5 "Courier New", monospace;
+  }
+  @media (max-width: 850px) {
+    .entries { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 520px) {
+    .entries { grid-template-columns: minmax(0, 1fr); }
+    .card { min-height: auto; }
+  }
+</style>
 </head>
-
 <body>
-
-  <div class="glitch-header" data-text="Luxe vs the World">Luxe vs the World</div>
-
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="blog.html">Blog</a>
-    <a href="about.html">About Me</a>
-    <a href="verse.html">Verse of the Day</a>
-    <a href="https://www.instagram.com/lvwblog/" target="_blank">Socials</a>
-  </nav>
-
-  <main>
-    <h2 class="section-title">blog entries:</h2>
-
-    <ul class="blog-list">
-      <li><a href="posts/first-post.html">⟶ No more podcast?? </a></li>
-      <li><a href="posts/second-post.html">⟶ Post Grad Life </a></li>
-      <li><a href="posts/third-post.html">⟶ Side of the Road, Center of His Will </a></li>
-      <li><a href="posts/fourth-post.html">⟶ Alive in flesh, Absent in Friendship </a></li>
-      <li><a href="posts/fifth-post.html">⟶ Dead To Sin, Alive In Christ </a></li>
-      <li><a href="posts/sixth-post.html">⟶ The Blood That Gives Life, The Blood That Needs Help </a></li>
-      <li><a href="posts/seventh-post.html">⟶ Girl, Do Better </a></li>
-    </ul>
-  </main>
-
-  <footer>
-    <p>&copy; 2025 Luxe vs the World. All Rights Reserved — but freely given by Grace ✨</p>
-  </footer>
-
-  <script src="script.js"></script>
+<header>
+  <div class="wrap masthead">
+    <span class="brand">Luxe vs the World</span>
+    <nav aria-label="Main navigation">
+      <a href="https://shaluxe.github.io/luxe-vs-the-world/index.html" target="_blank" rel="noopener">Home</a>
+      <span aria-current="page">Blog</span>
+      <a href="https://shaluxe.github.io/luxe-vs-the-world/about.html" target="_blank" rel="noopener">About Me</a>
+      <a href="https://www.instagram.com/shaluxe/" target="_blank" rel="noopener">Socials</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h1>The journal.</h1>
+    <p>For everything I said I was going to keep to myself.</p>
+  </section>
+  <ul class="entries">
+    <li><a class="card" href="https://shaluxe.github.io/luxe-vs-the-world/posts/first-post.html" target="_blank" rel="noopener"><span class="title">No more podcast??</span><span class="read" aria-hidden="true">Read post ♡</span></a></li>
+    <li><a class="card" href="https://shaluxe.github.io/luxe-vs-the-world/posts/second-post.html" target="_blank" rel="noopener"><span class="title">Post Grad Life</span><span class="read" aria-hidden="true">Read post ♡</span></a></li>
+    <li><a class="card" href="https://shaluxe.github.io/luxe-vs-the-world/posts/third-post.html" target="_blank" rel="noopener"><span class="title">Side of the Road, Center of His Will</span><span class="read" aria-hidden="true">Read post ♡</span></a></li>
+    <li><a class="card" href="https://shaluxe.github.io/luxe-vs-the-world/posts/fourth-post.html" target="_blank" rel="noopener"><span class="title">Alive in flesh, Absent in Friendship</span><span class="read" aria-hidden="true">Read post ♡</span></a></li>
+    <li><a class="card" href="https://shaluxe.github.io/luxe-vs-the-world/posts/fifth-post.html" target="_blank" rel="noopener"><span class="title">Dead To Sin, Alive In Christ</span><span class="read" aria-hidden="true">Read post ♡</span></a></li>
+    <li><a class="card" href="https://shaluxe.github.io/luxe-vs-the-world/posts/sixth-post.html" target="_blank" rel="noopener"><span class="title">The Blood That Gives Life, The Blood That Needs Help</span><span class="read" aria-hidden="true">Read post ♡</span></a></li>
+    <li><a class="card" href="https://shaluxe.github.io/luxe-vs-the-world/posts/seventh-post.html" target="_blank" rel="noopener"><span class="title">Girl, Do Better</span><span class="read" aria-hidden="true">Read post ♡</span></a></li>
+  </ul>
+</main>
+<footer>© 2025 Luxe vs the World. All Rights Reserved — but freely given by Grace ✨</footer>
 </body>
 </html>
