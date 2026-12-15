@@ -1,187 +1,124 @@
-	<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Luxe vs the World</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
-</head>
-<body>
-	<div class="status-bar">
-  <span id="nowPlaying">🎧 Now Playing: “Surrounded By Holy” – Bethel Music & Zahriya Zachary</span>
-  <span id="visitorCount">You’re visitor #<span id="counter">00000</span></span>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  </style>
-</head>
-<body>
-
-<div>
-
-<script>
-  window.addEventListener("load", () => {
-    let fakeCount = Number(localStorage.getItem("luxeFakeCounter")) || 1342;
-    fakeCount += Math.floor(Math.random() * 1) + 1;
-    localStorage.setItem("luxeFakeCounter", fakeCount);
-    document.getElementById("counter").textContent = String(fakeCount).padStart(5, '0');
-  });
-</script>
-
-</script>
-
-	<div id="bff-message" class="bff-popup hidden">
-  <span class="heart">💖</span>
-  <span id="bff-text">Luxe.exe is glowing today</span>
-</div>
-
-  <div class="glitch-header" data-text="Luxe vs the World">Luxe vs the World</div>
-
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="blog.html">Blog</a>
-    <a href="about.html">About Me</a>
-    <a href="verse.html">Verse of the Day</a>
-    <a href="https://www.instagram.com/lvwblog/" target="_blank">Socials</a>
-  </nav>
-
-  <main>
-    <section class="typewriter">
-      <p>In my 20s loving God✨</p>
-    </section>
-	
-  </main>
-
-  <script src="script.js"></script>
-	
-<script>
-  const bffMessages = [
-    "💌 Luxe.exe is glowing today",
-    "🧃 You’ve got new verses to check",
-    "📟 Incoming message from ur lord and savior",
-    "🧁 You're God's child, ok?",
-    "🌐 The web is lucky to have you",
-    "💿 Fruits of the spirit loading...",
-    "💖 Did you pray today?",
-    "🎀 Dicernment detected!"
-  ];
-
-  function showBFFMessage() {
-    const msgBox = document.getElementById("bff-message");
-    const msgText = document.getElementById("bff-text");
-    const randomMsg = bffMessages[Math.floor(Math.random() * bffMessages.length)];
-
-    msgText.textContent = randomMsg;
-    msgBox.classList.remove("hidden");
-
-    setTimeout(() => {
-      msgBox.classList.add("hidden");
-    }, 2000); // disappears after 20 sec
-  }
-
-  function startBFFPopups() {
-    setInterval(() => {
-      showBFFMessage();
-    }, Math.random() * (30000 - 10000) + 10000); // every 5 sec
-  }
-
-  window.addEventListener("load", startBFFPopups);
-</script>
-</body>
-</html>
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Featured Blogs Spotlight</title>
-
-  <!-- Pixel Font for Cards -->
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
-
-  <style>
-    body {
-      background-color: #bde3ba; /* light pink background */
-      font-family: Arial, sans-serif;
-      margin: 40px;
-      color: #222;
-    }
-
-    h2 {
-      text-align: center;
-      font-size: 28px;
-      margin-bottom: 30px;
-      color: #63088a;
-      text-shadow: 1px 1px #fff;
-    }
-
-    .spotlight-container {
-      max-width: 900px;
-      margin: 0 auto;
-    }
-
-    .blog-cards {
-      display: flex;
-      gap: 25px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .blog-card {
-      font-family: 'Press Start 2P', cursive;
-      background: #ffa8f1;
-      border: 4px solid #63088a;
-      border-radius: 4px;
-      width: 280px;
-      height: 160px;
-      box-shadow:
-        0 0 0 2px #63088a,
-        4px 4px 0 #d591f2;
-      cursor: pointer;
-      transition: transform 0.2s ease;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px;
-      text-align: center;
-      color: #63088a;
-      font-size: 12px;
-      text-shadow: 1px 1px #fff;
-      text-decoration: none;
-    }
-
-    .blog-card:hover {
-      transform: scale(1.05);
-      box-shadow:
-        0 0 0 2px #63088a,
-        6px 6px 0 #d591f2;
-    }
-  </style>
+  <title>Luxe vs the World</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
-<body>
 
-  <div class="spotlight-container">
-    <h2>✨ Featured Blogs Spotlight ✨</h2>
-    <div class="blog-cards">
-        <a href="posts/fifth-post.html" class="blog-card" title="Dead To Sin, Alive In Christ">
-        Dead To Sin, Alive In Christ
-      </a>
-       <a href="posts/sixth-post.html" class="blog-card" title="The Blood That Gives Life, The Blood That Needs Help">
-        The Blood That Gives Life, The Blood That Needs Help
-      </a>
-      <a href="posts/seventh-post.html" class="blog-card" title="Girl, Do Better">
-        Girl, Do Better
-	  </a>
+<body class="about-page home-page">
+  <header class="about-header">
+    <div class="glitch-header" data-text="Luxe vs the World">
+      Luxe vs the World
     </div>
-  </div>
 
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="about.html">About Me</a>
+      <a href="https://www.instagram.com/shaluxe/">Socials</a>
+    </nav>
+  </header>
+
+  <main class="about-layout home-layout">
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-intro">
+        <h1 id="home-title">Life, as I’m living it.</h1>
+        <p>
+          I’m Shaluxe. I write about what made me laugh, what kept me up,
+          and what I’m still figuring out. If I’m still thinking about it
+          the next day, it’ll probably end up here.
+        </p>
+        <a class="home-button" href="blog.html">Explore the journal</a>
+      </div>
+
+      <a class="home-spotlight" href="posts/seventh-post.html">
+        <span class="home-label">Featured essay ♡</span>
+        <h2>Girl, Do Better</h2>
+        <span>Read the post</span>
+      </a>
+    </section>
+
+    <div class="home-lower">
+      <section aria-labelledby="featured-title">
+        <h2 class="home-section-title" id="featured-title">From the journal</h2>
+
+        <ul class="home-entries">
+          <li>
+            <a class="home-entry" href="posts/fifth-post.html">
+              Dead To Sin, Alive In Christ
+            </a>
+          </li>
+          <li>
+            <a class="home-entry" href="posts/sixth-post.html">
+              The Blood That Gives Life, The Blood That Needs Help
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <aside class="home-extras" aria-label="From Luxe">
+        <section class="about-music" aria-labelledby="home-music-title">
+          <h2 id="home-music-title">Currently looping ♫</h2>
+
+          <div class="music-screen">
+            <div class="record" aria-hidden="true"><span>♡</span></div>
+            <div>
+              <p class="track-title">Damaged Goods</p>
+              <p class="track-artist">Larissa Lambert</p>
+            </div>
+          </div>
+
+          <div class="track-line" aria-hidden="true"></div>
+        </section>
+
+        <section class="home-note" id="home-note" hidden>
+          <button class="home-note-button" type="button"
+            aria-expanded="false" aria-controls="home-note-text">
+            💌 Open a note from Luxe
+          </button>
+          <p id="home-note-text" hidden>
+            You can miss him and still have plans at eight.
+          </p>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="about-footer home-footer">
+    <p>Luxe vs the World ♡ Hand-sewn for the internet.</p>
+    <p id="home-visits" hidden>Visits on this browser <span id="counter"></span></p>
+  </footer>
+
+  <script>
+    const note = document.querySelector("#home-note");
+    const noteButton = note.querySelector("button");
+    const noteText = document.querySelector("#home-note-text");
+
+    note.hidden = false;
+
+    noteButton.addEventListener("click", () => {
+      const isOpening = noteText.hidden;
+      noteText.hidden = !isOpening;
+      noteButton.setAttribute("aria-expanded", String(isOpening));
+      noteButton.textContent = isOpening
+        ? "💌 Fold up the note"
+        : "💌 Open a note from Luxe";
+    });
+
+    try {
+      const savedCount = Number(localStorage.getItem("luxeFakeCounter"));
+      const count = Number.isSafeInteger(savedCount) && savedCount >= 0
+        ? savedCount + 1
+        : 1;
+
+      localStorage.setItem("luxeFakeCounter", String(count));
+      document.querySelector("#counter").textContent = String(count).padStart(5, "0");
+      document.querySelector("#home-visits").hidden = false;
+    } catch {
+      // The counter stays hidden when browser storage is unavailable.
+    }
+  </script>
 </body>
 </html>
-<footer>
-    <p>&copy; 2025 Luxe vs the World. All Rights Reserved — but freely given by Grace ✨.</p>
-  </footer>
