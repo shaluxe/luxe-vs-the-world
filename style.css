@@ -696,3 +696,190 @@ body.about-page {
 .post-page .post-next:hover .post-next-title {
   text-decoration: underline;
 }
+/* Home — Poolside scrapbook */
+
+.home-page main.home-layout {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+}
+
+.home-page .home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  border: 2px solid var(--ink);
+  box-shadow: 5px 5px var(--ink);
+}
+
+.home-page .home-intro,
+.home-page .home-spotlight {
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+}
+
+.home-page .home-intro {
+  background: #16376a;
+  color: var(--paper);
+}
+
+.home-page .home-intro h1 {
+  max-width: 11ch;
+  margin: 0 0 1rem;
+  color: var(--lemon);
+  font: italic clamp(3rem, 7vw, 6.25rem)/.96 Georgia, serif;
+  letter-spacing: -.06em;
+  text-shadow: none;
+}
+
+.home-page .home-intro p {
+  max-width: 43ch;
+  font-size: clamp(1rem, 1.7vw, 1.15rem);
+}
+
+.home-page .home-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: .55rem .85rem;
+  background: var(--lemon);
+  color: var(--ink);
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.home-page .home-spotlight {
+  display: grid;
+  align-content: center;
+  gap: .7rem;
+  border-left: 2px solid var(--ink);
+  background: var(--berry);
+  color: white;
+  text-decoration: none;
+}
+
+.home-page .home-spotlight h2 {
+  margin: 0;
+  color: inherit;
+  font: normal clamp(2.5rem, 5vw, 4.25rem)/1 Georgia, serif;
+  text-shadow: none;
+}
+
+.home-page .home-label,
+.home-page .home-note-button {
+  font: bold .95rem/1.4 "Courier New", monospace;
+}
+
+.home-page .home-label {
+  color: var(--lemon);
+}
+
+.home-page .home-lower {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: clamp(1.2rem, 3vw, 2rem);
+}
+
+.home-page .home-section-title {
+  margin: 0 0 .7rem;
+  color: var(--ink);
+  font: normal clamp(1.75rem, 4vw, 2.4rem)/1.1 Georgia, serif;
+  text-shadow: none;
+}
+
+.home-page .home-entries {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .85rem;
+  list-style: none;
+}
+
+.home-page .home-entry {
+  display: grid;
+  align-content: center;
+  height: 100%;
+  min-height: 7rem;
+  padding: 1rem;
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px var(--ink);
+  background: var(--lemon);
+  color: var(--ink);
+  font: normal clamp(1.15rem, 2.5vw, 1.5rem)/1.2 Georgia, serif;
+  text-decoration: none;
+}
+
+.home-page .home-entries li + li .home-entry {
+  background: var(--pink);
+}
+
+.home-page .home-extras {
+  display: grid;
+  align-content: start;
+  gap: .85rem;
+}
+
+.home-page .about-music h2 {
+  margin-bottom: .45rem;
+  color: var(--ink);
+  font: bold 1rem/1.35 "Courier New", monospace;
+  text-shadow: none;
+}
+
+.home-page .track-title {
+  font: bold 1.25rem Georgia, serif;
+}
+
+.home-page .track-artist {
+  font-size: .875rem;
+}
+
+.home-page .home-note {
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px var(--ink);
+  background: var(--paper);
+}
+
+.home-page .home-note-button {
+  width: 100%;
+  padding: .7rem .9rem;
+  border: 0;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+}
+
+.home-page #home-note-text {
+  padding: 0 .9rem .75rem;
+  font: italic 1.12rem/1.5 Georgia, serif;
+}
+
+.home-page .home-button:hover,
+.home-page .home-spotlight:hover h2,
+.home-page .home-entry:hover,
+.home-page .home-note-button:hover {
+  text-decoration: underline;
+  text-underline-offset: .16em;
+}
+
+.home-page .home-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+  padding-inline: 4vw;
+}
+
+@media (max-width: 720px) {
+  .home-page .home-hero,
+  .home-page .home-lower {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .home-page .home-spotlight {
+    border-left: 0;
+    border-top: 2px solid var(--ink);
+  }
+}
+
+@media (max-width: 440px) {
+  .home-page .home-entries {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
