@@ -580,3 +580,83 @@ body.about-page {
     min-height: auto;
   }
 }
+
+/* Individual journal posts */
+
+.post-page main.post-layout {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: start;
+  gap: 1.1rem;
+  width: min(92%, 58rem);
+}
+
+.post-page .post-back {
+  justify-self: start;
+  padding: .45rem .75rem;
+  border: 2px solid var(--ink);
+  box-shadow: 3px 3px var(--ink);
+  background: var(--lemon);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.post-page .post-back:hover {
+  text-decoration: underline;
+}
+
+.post-page .post-paper {
+  min-width: 0;
+  border: 2px solid var(--ink);
+  box-shadow: 5px 5px var(--ink);
+  background: var(--paper);
+}
+
+.post-page .post-cover {
+  padding: clamp(1.4rem, 5vw, 3rem);
+  border-bottom: 2px solid var(--ink);
+  background: var(--pink);
+}
+
+.post-page .post-date {
+  margin-bottom: .65rem;
+  font: bold .9rem/1.5 "Courier New", monospace;
+}
+
+.post-page .post-cover h1 {
+  margin: 0;
+  color: var(--berry);
+  font: italic clamp(2.25rem, 6vw, 4.5rem)/1.03 Georgia, serif;
+  letter-spacing: -.05em;
+  text-shadow: none;
+  overflow-wrap: anywhere;
+}
+
+.post-page .post-copy {
+  max-width: 72ch;
+  margin-inline: auto;
+  padding: clamp(1.4rem, 5vw, 3rem);
+  overflow-wrap: anywhere;
+}
+
+.post-page .post-copy p {
+  margin: 0 0 1.2em;
+  font: clamp(1.05rem, 2vw, 1.2rem)/1.8 Georgia, serif;
+}
+
+.post-page .post-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.post-page .post-copy .post-opening {
+  color: var(--berry);
+  font-size: clamp(1.3rem, 3vw, 1.9rem);
+  font-weight: bold;
+  line-height: 1.3;
+}
+
+.post-page .post-copy img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
