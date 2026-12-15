@@ -1,35 +1,129 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Dead To Sin, Alive in Christ</title>
-  <link rel="stylesheet" href="../style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dead To Sin, Alive in Christ | Luxe vs the World</title>
+<style>
+  * { box-sizing: border-box; }
+  :root {
+    --ink: #182d56;
+    --pink: #fad2e3;
+    --berry: #9b1e55;
+    --yellow: #fff090;
+    --paper: #fff9f5;
+  }
+  body {
+    margin: 0;
+    color: var(--ink);
+    background: #75d8dc url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24'%3E%3Cpath fill='%23182D56' fill-opacity='.27' d='M12 16s-5-3.4-5-6.1a2.7 2.7 0 0 1 5-1.4 2.7 2.7 0 0 1 5 1.4C17 12.6 12 16 12 16Z'/%3E%3C/svg%3E");
+    font: 1rem/1.5 system-ui, sans-serif;
+  }
+  h1, p { margin: 0; }
+  a { color: inherit; }
+  a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+  .masthead {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .65rem 1.5rem;
+    padding: 1rem 4%;
+    background: var(--pink);
+    border-bottom: 2px solid var(--ink);
+  }
+  .brand { font: bold clamp(1rem, 3vw, 1.65rem) "Courier New", monospace; }
+  nav { display: flex; flex-wrap: wrap; gap: .35rem; }
+  nav a { padding: .25rem .55rem; font-weight: 650; text-decoration: none; }
+  nav a:hover, nav [aria-current] { background: var(--yellow); }
+  main { width: min(92%, 58rem); margin: auto; padding-block: clamp(1.4rem, 4vw, 3rem); }
+  .back {
+    display: inline-block;
+    margin-bottom: 1.15rem;
+    padding: .35rem .7rem;
+    border: 2px solid var(--ink);
+    box-shadow: 3px 3px var(--ink);
+    background: var(--yellow);
+    font: bold .85rem/1.5 "Courier New", monospace;
+    text-decoration: none;
+  }
+  .story, .next { border: 2px solid var(--ink); box-shadow: 5px 5px var(--ink); }
+  .story { background: var(--paper); }
+  .cover {
+    padding: clamp(1.25rem, 5vw, 3rem);
+    border-bottom: 2px solid var(--ink);
+    background: var(--pink);
+  }
+  .date, .next-label { font: bold .85rem/1.5 "Courier New", monospace; }
+  h1 {
+    max-width: 17ch;
+    margin-top: .5rem;
+    color: var(--berry);
+    font: italic clamp(2.35rem, 7vw, 4.75rem)/.99 Georgia, serif;
+    letter-spacing: -.055em;
+  }
+  .copy {
+    max-width: 68ch;
+    margin-inline: auto;
+    padding: clamp(1.25rem, 5vw, 3rem);
+    font: clamp(1.05rem, 2vw, 1.2rem)/1.8 Georgia, serif;
+  }
+  .copy p + p { margin-top: 1em; }
+  .opening mark {
+    background: var(--yellow);
+    color: var(--berry);
+    padding: .05em .25em;
+    font-size: 1.2em;
+    font-weight: bold;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+  .next {
+    display: block;
+    margin-top: 1.4rem;
+    padding: 1rem 1.35rem;
+    background: var(--pink);
+    text-decoration: none;
+  }
+  .next-title { display: block; margin-top: .2rem; color: var(--berry); font: 1.4rem/1.2 Georgia, serif; }
+  .next:hover .next-title { text-decoration: underline; }
+  footer {
+    padding: 1rem;
+    border-top: 2px solid var(--ink);
+    background: var(--pink);
+    text-align: center;
+    font: bold .9rem/1.5 "Courier New", monospace;
+  }
+</style>
 </head>
 <body>
-
-  <div class="glitch-header" data-text="Luxe vs the World">Luxe vs the World</div>
-
-  <nav>
-    <a href="../index.html">Home</a>
-    <a href="../blog.html">Blog</a>
-    <a href="../about.html">About Me</a>
-    <a href="../verse.html">Verse of the Day</a>
-    <a href="https://your-social-link" target="_blank">Socials</a>
+<header class="masthead">
+  <span class="brand">Luxe vs the World</span>
+  <nav aria-label="Main navigation">
+    <a href="https://shaluxe.github.io/luxe-vs-the-world/index.html" target="_blank" rel="noopener">Home</a>
+    <a href="https://shaluxe.github.io/luxe-vs-the-world/blog.html" aria-current="location" target="_blank" rel="noopener">Blog</a>
+    <a href="https://shaluxe.github.io/luxe-vs-the-world/about.html" target="_blank" rel="noopener">About Me</a>
+    <a href="https://www.instagram.com/shaluxe/" target="_blank" rel="noopener">Socials</a>
   </nav>
-  <main>
-    <h2>Dead To Sin, Alive in Christ</h2>
-    <p><em>Posted August 2025</em></p>
-
-    <article>
-      <p>I GOT BAPTISED TODAYYYYYYY!!!!! What Jesus did in my heart, I declared in the water. I am sooooooo full of joy I don't even know how to express it through the screen you just need to catch me in person. Going from depression and multiple suicide attempts to fully commiting my life to God and walking in my purpose. This day has been LONG awaited. To my community, you guys have watched my trials and tribulations and have continued to stand with me and pray over me. This is a glorious day not only for me, but for yall. The heavens are rejoicing at the community I have now compared to my past relationships with people. I am renewed. It's so interesting because the way my week went just feels like every thing that happened was just so intentional. God is so detailed and intentional with everything he does in my life and wow. When I emerged from the water, it felt like I was entering a new self. I am so excited for the future and what God has in store for me, but let me not act like the devil not finna work 10 times harder, but my God is bigger than anything he tries to bring my way. Galatians 2:20 says 'I have been crucified in Christ and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me' I am forever grateful for God's grace. He literally gave his one and only son to die for our sins. That is literally a love like no other. Today I chose Jesus publicly and from now on, I'll follow and surrender myself to him fully. This is not the end of my story, but the beginning of a new life in Christ. (August 23 2025)<p>
-    </article>
-  </main>
-
-  <footer>
-    <p>&copy; 2025 Luxe vs the World.</p>
-  </footer>
-
+</header>
+<main>
+  <a class="back" href="https://shaluxe.github.io/luxe-vs-the-world/blog.html" target="_blank" rel="noopener">← Back to the journal</a>
+  <article class="story" aria-labelledby="post-title">
+    <header class="cover">
+      <p class="date">Posted <time datetime="2025-08">August 2025</time></p>
+      <h1 id="post-title">Dead To Sin, Alive in Christ</h1>
+    </header>
+    <div class="copy">
+      <p class="opening"><mark>I GOT BAPTISED TODAYYYYYYY!!!!!</mark></p>
+      <p>What Jesus did in my heart, I declared in the water. I am sooooooo full of joy I don't even know how to express it through the screen you just need to catch me in person. Going from depression and multiple suicide attempts to fully commiting my life to God and walking in my purpose. This day has been LONG awaited.</p>
+      <p>To my community, you guys have watched my trials and tribulations and have continued to stand with me and pray over me. This is a glorious day not only for me, but for yall. The heavens are rejoicing at the community I have now compared to my past relationships with people. I am renewed.</p>
+    </div>
+  </article>
+  <a class="next" href="https://shaluxe.github.io/luxe-vs-the-world/posts/sixth-post.html" target="_blank" rel="noopener">
+    <span class="next-label">Read next ♡</span>
+    <span class="next-title">The Blood That Gives Life, The Blood That Needs Help</span>
+  </a>
+</main>
+<footer>© 2025 Luxe vs the World.</footer>
 </body>
 </html>
